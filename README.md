@@ -183,4 +183,4 @@ Mahmoud Saad Noaman, Ahmed Bassem, Rola Tarek
 
 <!-- ## License -->
 
-MIT. Add the `LICENSE` file to the repository if it is missing.
+<!-- MIT. Add the `LICENSE` file to the repository if it is missing. -->
